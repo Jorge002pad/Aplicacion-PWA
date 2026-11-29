@@ -1,21 +1,132 @@
 @import "tailwindcss";
 
-@theme {
-  --color-cream: #F7F6F2;
-  --color-sand: #EFECE6;
-  --color-line: #E7E5E4;
-  --color-charcoal: #1C1917;
-  --color-stone: #78716C;
-  --color-forest: #2D5A43;
-  --color-forest-dark: #244A36;
+:root {
+  color-scheme: light;
+  --app-page: #F7F6F2;
+  --app-surface: #FFFFFF;
+  --app-surface-muted: #EFECE6;
+  --app-border: #E7E5E4;
+  --app-control: #D6D3D1;
+  --app-text: #1C1917;
+  --app-muted: #78716C;
+  --app-subtle: #A8A29E;
+  --app-completed: #A8A29E;
+  --app-danger: #B42318;
+  --app-danger-soft: #FEF0EE;
+  --app-warning: #854D0E;
+  --app-warning-bg: #FEFCE8;
+  --app-warning-border: #FDE68A;
+  --app-accent: #2D5A43;
+  --app-accent-strong: #244A36;
+  --app-accent-contrast: #FFFFFF;
+  --app-accent-soft: #E5EEE8;
+  --swatch-forest: #2D5A43;
+  --swatch-purple: #6142C6;
+  --swatch-blue: #2457C5;
+  --swatch-amber: #965600;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --app-page: #F7F6F2;
+  --app-surface: #FFFFFF;
+  --app-surface-muted: #EFECE6;
+  --app-border: #E7E5E4;
+  --app-control: #D6D3D1;
+  --app-text: #1C1917;
+  --app-muted: #78716C;
+  --app-subtle: #A8A29E;
+  --app-completed: #A8A29E;
+  --app-danger: #B42318;
+  --app-danger-soft: #FEF0EE;
+  --app-warning: #854D0E;
+  --app-warning-bg: #FEFCE8;
+  --app-warning-border: #FDE68A;
+  --swatch-forest: #2D5A43;
+  --swatch-purple: #6142C6;
+  --swatch-blue: #2457C5;
+  --swatch-amber: #965600;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --app-page: #121316;
+  --app-surface: #1C1E24;
+  --app-surface-muted: #24262D;
+  --app-border: #2E323D;
+  --app-control: #414653;
+  --app-text: #F4F4F5;
+  --app-muted: #A1A1AA;
+  --app-subtle: #777D8A;
+  --app-completed: #8B909B;
+  --app-danger: #FF8A83;
+  --app-danger-soft: #382323;
+  --app-warning: #FACC6B;
+  --app-warning-bg: #332B1B;
+  --app-warning-border: #55451F;
+  --swatch-forest: #82D8A3;
+  --swatch-purple: #B6A1FF;
+  --swatch-blue: #8BB8FF;
+  --swatch-amber: #FFD27B;
+}
+
+:root[data-theme="light"][data-accent="forest"] {
+  --app-accent: #2D5A43; --app-accent-strong: #244A36; --app-accent-contrast: #FFFFFF; --app-accent-soft: #E5EEE8;
+}
+:root[data-theme="light"][data-accent="purple"] {
+  --app-accent: #6142C6; --app-accent-strong: #5034AB; --app-accent-contrast: #FFFFFF; --app-accent-soft: #EDE8FB;
+}
+:root[data-theme="light"][data-accent="blue"] {
+  --app-accent: #2457C5; --app-accent-strong: #1D49A5; --app-accent-contrast: #FFFFFF; --app-accent-soft: #E7EEFC;
+}
+:root[data-theme="light"][data-accent="amber"] {
+  --app-accent: #965600; --app-accent-strong: #7A4500; --app-accent-contrast: #FFFFFF; --app-accent-soft: #F8EEDB;
+}
+
+:root[data-theme="dark"][data-accent="forest"] {
+  --app-accent: #82D8A3; --app-accent-strong: #94E0B2; --app-accent-contrast: #12261A; --app-accent-soft: #20352A;
+}
+:root[data-theme="dark"][data-accent="purple"] {
+  --app-accent: #B6A1FF; --app-accent-strong: #C4B5FD; --app-accent-contrast: #241A3D; --app-accent-soft: #30264A;
+}
+:root[data-theme="dark"][data-accent="blue"] {
+  --app-accent: #8BB8FF; --app-accent-strong: #9FC5FF; --app-accent-contrast: #111B30; --app-accent-soft: #22324A;
+}
+:root[data-theme="dark"][data-accent="amber"] {
+  --app-accent: #FFD27B; --app-accent-strong: #FFDC91; --app-accent-contrast: #2E2110; --app-accent-soft: #3A2B14;
+}
+
+@theme inline {
   --font-sans: "InterVariable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-page: var(--app-page);
+  --color-surface: var(--app-surface);
+  --color-surface-muted: var(--app-surface-muted);
+  --color-line: var(--app-border);
+  --color-control: var(--app-control);
+  --color-ink: var(--app-text);
+  --color-ink-muted: var(--app-muted);
+  --color-ink-subtle: var(--app-subtle);
+  --color-completed: var(--app-completed);
+  --color-danger: var(--app-danger);
+  --color-danger-soft: var(--app-danger-soft);
+  --color-warning: var(--app-warning);
+  --color-warning-bg: var(--app-warning-bg);
+  --color-warning-border: var(--app-warning-border);
+  --color-accent: var(--app-accent);
+  --color-accent-strong: var(--app-accent-strong);
+  --color-accent-contrast: var(--app-accent-contrast);
+  --color-accent-soft: var(--app-accent-soft);
+  --color-swatch-forest: var(--swatch-forest);
+  --color-swatch-purple: var(--swatch-purple);
+  --color-swatch-blue: var(--swatch-blue);
+  --color-swatch-amber: var(--swatch-amber);
 }
 
 @layer base {
   :root {
     font-family: var(--font-sans);
-    color: var(--color-charcoal);
-    background: var(--color-cream);
+    color: var(--app-text);
+    background: var(--app-page);
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
@@ -28,5 +139,5 @@
   body { min-width: 320px; overscroll-behavior: none; }
   button, input { font: inherit; }
   button { cursor: pointer; }
-  ::selection { color: #fff; background: var(--color-forest); }
+  ::selection { color: var(--app-accent-contrast); background: var(--app-accent); }
 }
