@@ -53,6 +53,8 @@ docs/
 
 Las tareas se guardan en el almacenamiento local del navegador. No hay cuentas, API ni sincronización entre dispositivos. El navegador o el usuario pueden borrar esos datos. No guardes información sensible en esta demo.
 
+Las preferencias de modo claro/nocturno y color de acento también se guardan localmente en `localStorage`.
+
 ## Despliegue
 
 El proyecto está preparado para Vercel. Importa el repositorio como proyecto Vite, usa `npm run build` como comando de compilación y `dist` como directorio de salida. La configuración de `vercel.json` envía las rutas de la SPA a la entrada de la aplicación. Los despliegues de Git se administran desde la integración del proyecto en Vercel.
